@@ -1,0 +1,929 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="https://static.readdy.ai/static/e.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nopAccelerate - Global eCommerce & IT Solutions</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>tailwind.config={theme:{extend:{colors:{primary:'#2563eb',secondary:'#3b82f6'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <style>
+        :where([class^="ri-"])::before { content: "\f3c2"; }
+    </style>
+</head>
+<body class="bg-white text-gray-900">
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white border-b border-gray-100">
+        <div class="w-full px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <div><img style="width: 250px; height: 60px;" src="Screenshot_2025-11-20_002217-removebg-preview.png"></div>
+                </div>
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#" class="text-gray-700 hover:text-primary transition-colors">Home</a>
+                    <a href="#" class="text-gray-700 hover:text-primary transition-colors">Services</a>
+                    <a href="#" class="text-gray-700 hover:text-primary transition-colors">Solutions</a>
+                    <a href="#" class="text-gray-700 hover:text-primary transition-colors">About</a>
+                    <a href="#" class="text-gray-700 hover:text-primary transition-colors">Case Studies</a>
+                    <a href="#" class="text-gray-700 hover:text-primary transition-colors">Blog</a>
+                </nav>
+                <button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-blue-700 transition-colors whitespace-nowrap">
+                    Contact Us
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center" style="background-image: url('https://readdy.ai/api/search-image?query=modern%20technology%20workspace%20with%20clean%20minimalist%20design%20featuring%20soft%20blue%20and%20white%20gradient%20background%20with%20subtle%20geometric%20patterns%20and%20digital%20elements%20representing%20innovation%20and%20global%20connectivity&width=1920&height=1080&seq=hero1&orientation=landscape'); background-size: cover; background-position: center;">
+        <div class="absolute inset-0 bg-gradient-to-r from-white/95 via-white/80 to-transparent"></div>
+        <div class="relative w-full px-6 lg:px-8">
+            <div class="max-w-7xl mx-auto">
+                <div class="max-w-2xl">
+                    <h1 class="text-5xl lg:text-6xl font-bold text-gray-900 mb-6">
+                        Global eCommerce & IT Solutions Partner
+                    </h1>
+                    <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                        We accelerate digital transformation with cutting-edge technology, innovative solutions, and proven expertise. Building tomorrow's digital experiences today.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button class="bg-primary text-white px-8 py-4 !rounded-button hover:bg-blue-700 transition-colors text-lg font-semibold whitespace-nowrap">
+                            Get Started
+                        </button>
+                        <button class="border-2 border-primary text-primary px-8 py-4 !rounded-button hover:bg-primary hover:text-white transition-colors text-lg font-semibold whitespace-nowrap">
+                            View Our Work
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Logos -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Trusted by Leading Brands Worldwide</h2>
+                <p class="text-gray-600">Over 500+ companies trust us with their digital transformation</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-8 items-center">
+                <div class="flex items-center justify-center h-16 opacity-60 hover:opacity-100 transition-opacity">
+                    <div class="w-6 h-6 flex items-center justify-center"><i class="ri-microsoft-fill ri-2x text-gray-400"></i></div>
+                    <span class="ml-2 font-semibold text-gray-600">Microsoft</span>
+                </div>
+                <div class="flex items-center justify-center h-16 opacity-60 hover:opacity-100 transition-opacity">
+                    <div class="w-6 h-6 flex items-center justify-center"><i class="ri-amazon-fill ri-2x text-gray-400"></i></div>
+                    <span class="ml-2 font-semibold text-gray-600">Amazon</span>
+                </div>
+                <div class="flex items-center justify-center h-16 opacity-60 hover:opacity-100 transition-opacity">
+                    <div class="w-6 h-6 flex items-center justify-center"><i class="ri-google-fill ri-2x text-gray-400"></i></div>
+                    <span class="ml-2 font-semibold text-gray-600">Google</span>
+                </div>
+                <div class="flex items-center justify-center h-16 opacity-60 hover:opacity-100 transition-opacity">
+                    <div class="w-6 h-6 flex items-center justify-center"><i class="ri-apple-fill ri-2x text-gray-400"></i></div>
+                    <span class="ml-2 font-semibold text-gray-600">Apple</span>
+                </div>
+                <div class="flex items-center justify-center h-16 opacity-60 hover:opacity-100 transition-opacity">
+                    <div class="w-6 h-6 flex items-center justify-center"><i class="ri-meta-fill ri-2x text-gray-400"></i></div>
+                    <span class="ml-2 font-semibold text-gray-600">Meta</span>
+                </div>
+                <div class="flex items-center justify-center h-16 opacity-60 hover:opacity-100 transition-opacity">
+                    <div class="w-6 h-6 flex items-center justify-center"><i class="ri-netflix-fill ri-2x text-gray-400"></i></div>
+                    <span class="ml-2 font-semibold text-gray-600">Netflix</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Services -->
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Our Services</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Comprehensive digital solutions tailored to accelerate your business growth and digital transformation journey</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+                <div class="bg-white p-8 rounded-xl border border-gray-100 hover:shadow-lg transition-shadow">
+                    <div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg mb-6">
+                        <i class="ri-shopping-cart-line ri-xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">eCommerce Development</h3>
+                    <p class="text-gray-600">Custom eCommerce platforms built with scalability, performance, and user experience in mind</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl border border-gray-100 hover:shadow-lg transition-shadow">
+                    <div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg mb-6">
+                        <i class="ri-rocket-line ri-xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Digital Transformation</h3>
+                    <p class="text-gray-600">End-to-end digital transformation services to modernize your business operations</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl border border-gray-100 hover:shadow-lg transition-shadow">
+                    <div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg mb-6">
+                        <i class="ri-cloud-line ri-xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Cloud Solutions</h3>
+                    <p class="text-gray-600">Secure, scalable cloud infrastructure and migration services for optimal performance</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl border border-gray-100 hover:shadow-lg transition-shadow">
+                    <div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg mb-6">
+                        <i class="ri-smartphone-line ri-xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Mobile App Development</h3>
+                    <p class="text-gray-600">Native and cross-platform mobile applications that deliver exceptional user experiences</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl border border-gray-100 hover:shadow-lg transition-shadow">
+                    <div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg mb-6">
+                        <i class="ri-palette-line ri-xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">UI/UX Design</h3>
+                    <p class="text-gray-600">User-centered design solutions that enhance engagement and drive conversions</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl border border-gray-100 hover:shadow-lg transition-shadow">
+                    <div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg mb-6">
+                        <i class="ri-megaphone-line ri-xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Digital Marketing</h3>
+                    <p class="text-gray-600">Data-driven marketing strategies to boost your online presence and ROI</p>
+                </div>
+            </div>
+            <div class="text-center">
+                <button class="border border-primary text-primary px-8 py-3 !rounded-button hover:bg-primary hover:text-white transition-colors whitespace-nowrap">
+                    View All Services
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Why Choose nopAccelerate</h2>
+                <p class="text-xl text-gray-600">Your trusted partner for innovative technology solutions and digital excellence</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 flex items-center justify-center bg-primary rounded-full mx-auto mb-6">
+                        <i class="ri-global-line ri-xl text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-primary mb-2">15+</h3>
+                    <h4 class="text-lg font-semibold text-gray-900 mb-3">Years Experience</h4>
+                    <p class="text-gray-600">Global expertise serving clients across 40+ countries with proven results</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 flex items-center justify-center bg-primary rounded-full mx-auto mb-6">
+                        <i class="ri-award-line ri-xl text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-primary mb-2">500+</h3>
+                    <h4 class="text-lg font-semibold text-gray-900 mb-3">Projects Delivered</h4>
+                    <p class="text-gray-600">Proven track record of successful project delivery with 98% client satisfaction</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 flex items-center justify-center bg-primary rounded-full mx-auto mb-6">
+                        <i class="ri-cpu-line ri-xl text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-primary mb-2">24/7</h3>
+                    <h4 class="text-lg font-semibold text-gray-900 mb-3">Expert Support</h4>
+                    <p class="text-gray-600">Round-the-clock technical support and maintenance for uninterrupted operations</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 flex items-center justify-center bg-primary rounded-full mx-auto mb-6">
+                        <i class="ri-shield-check-line ri-xl text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-primary mb-2">100%</h3>
+                    <h4 class="text-lg font-semibold text-gray-900 mb-3">Security Focused</h4>
+                    <p class="text-gray-600">Enterprise-grade security standards and compliance with international regulations</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Specialized Solutions</h2>
+                <p class="text-xl text-gray-600">Industry-specific solutions designed to meet your unique business challenges</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl overflow-hidden border border-gray-100 hover:shadow-lg transition-shadow">
+                    <div class="h-48" style="background-image: url('https://readdy.ai/api/search-image?query=modern%20B2B%20platform%20interface%20with%20clean%20dashboard%20design%20showing%20business%20analytics%20and%20data%20visualization%20in%20professional%20blue%20and%20white%20color%20scheme&width=400&height=300&seq=solution1&orientation=landscape'); background-size: cover; background-position: center;"></div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">B2B Platforms</h3>
+                        <p class="text-gray-600 mb-4">Comprehensive B2B solutions with advanced features for wholesale, distribution, and enterprise sales</p>
+                        <button class="text-primary hover:text-blue-700 font-medium whitespace-nowrap">Learn More →</button>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl overflow-hidden border border-gray-100 hover:shadow-lg transition-shadow">
+                    <div class="h-48" style="background-image: url('https://readdy.ai/api/search-image?query=multi-vendor%20marketplace%20interface%20showing%20multiple%20seller%20products%20and%20categories%20with%20modern%20ecommerce%20design%20in%20clean%20professional%20layout&width=400&height=300&seq=solution2&orientation=landscape'); background-size: cover; background-position: center;"></div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">Multi-vendor Marketplaces</h3>
+                        <p class="text-gray-600 mb-4">Scalable marketplace platforms connecting multiple vendors with advanced management tools</p>
+                        <button class="text-primary hover:text-blue-700 font-medium whitespace-nowrap">Learn More →</button>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl overflow-hidden border border-gray-100 hover:shadow-lg transition-shadow">
+                    <div class="h-48" style="background-image: url('https://readdy.ai/api/search-image?query=enterprise%20integration%20system%20showing%20connected%20applications%20and%20data%20flow%20visualization%20with%20modern%20technical%20interface%20design&width=400&height=300&seq=solution3&orientation=landscape'); background-size: cover; background-position: center;"></div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">Enterprise Integration</h3>
+                        <p class="text-gray-600 mb-4">Seamless integration solutions connecting your existing systems with new platforms</p>
+                        <button class="text-primary hover:text-blue-700 font-medium whitespace-nowrap">Learn More →</button>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl overflow-hidden border border-gray-100 hover:shadow-lg transition-shadow">
+                    <div class="h-48" style="background-image: url('https://readdy.ai/api/search-image?query=custom%20software%20development%20workspace%20with%20code%20editor%20and%20modern%20development%20tools%20in%20clean%20professional%20environment&width=400&height=300&seq=solution4&orientation=landscape'); background-size: cover; background-position: center;"></div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">Custom Development</h3>
+                        <p class="text-gray-600 mb-4">Tailored software solutions built to match your specific business requirements and workflows</p>
+                        <button class="text-primary hover:text-blue-700 font-medium whitespace-nowrap">Learn More →</button>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl overflow-hidden border border-gray-100 hover:shadow-lg transition-shadow">
+                    <div class="h-48" style="background-image: url('https://readdy.ai/api/search-image?query=artificial%20intelligence%20and%20machine%20learning%20interface%20showing%20AI%20algorithms%20and%20data%20processing%20in%20modern%20tech%20environment&width=400&height=300&seq=solution5&orientation=landscape'); background-size: cover; background-position: center;"></div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">AI Solutions</h3>
+                        <p class="text-gray-600 mb-4">Intelligent automation and AI-powered features to enhance user experience and business efficiency</p>
+                        <button class="text-primary hover:text-blue-700 font-medium whitespace-nowrap">Learn More →</button>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl overflow-hidden border border-gray-100 hover:shadow-lg transition-shadow">
+                    <div class="h-48" style="background-image: url('https://readdy.ai/api/search-image?query=cloud%20migration%20and%20infrastructure%20showing%20servers%20and%20cloud%20technology%20with%20modern%20data%20center%20visualization&width=400&height=300&seq=solution6&orientation=landscape'); background-size: cover; background-position: center;"></div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">Cloud Migration</h3>
+                        <p class="text-gray-600 mb-4">Secure and efficient cloud migration services with minimal downtime and maximum performance</p>
+                        <button class="text-primary hover:text-blue-700 font-medium whitespace-nowrap">Learn More →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Awards & Recognitions -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Awards & Recognitions</h2>
+                <p class="text-gray-600">Industry recognition for our excellence in technology and innovation</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-8 items-center">
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-16 h-16 flex items-center justify-center bg-yellow-100 rounded-full mb-3">
+                        <i class="ri-award-fill ri-xl text-yellow-600"></i>
+                    </div>
+                    <span class="text-sm font-medium text-gray-700">Microsoft Partner</span>
+                </div>
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-16 h-16 flex items-center justify-center bg-orange-100 rounded-full mb-3">
+                        <i class="ri-cloud-fill ri-xl text-orange-600"></i>
+                    </div>
+                    <span class="text-sm font-medium text-gray-700">AWS Certified</span>
+                </div>
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-16 h-16 flex items-center justify-center bg-blue-100 rounded-full mb-3">
+                        <i class="ri-google-fill ri-xl text-blue-600"></i>
+                    </div>
+                    <span class="text-sm font-medium text-gray-700">Google Cloud</span>
+                </div>
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-16 h-16 flex items-center justify-center bg-green-100 rounded-full mb-3">
+                        <i class="ri-shield-check-fill ri-xl text-green-600"></i>
+                    </div>
+                    <span class="text-sm font-medium text-gray-700">ISO 27001</span>
+                </div>
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-16 h-16 flex items-center justify-center bg-purple-100 rounded-full mb-3">
+                        <i class="ri-star-fill ri-xl text-purple-600"></i>
+                    </div>
+                    <span class="text-sm font-medium text-gray-700">Top Developer</span>
+                </div>
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-16 h-16 flex items-center justify-center bg-red-100 rounded-full mb-3">
+                        <i class="ri-trophy-fill ri-xl text-red-600"></i>
+                    </div>
+                    <span class="text-sm font-medium text-gray-700">Best Agency</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI-Powered Expertise -->
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold text-gray-900 mb-6">AI-Powered Innovation</h2>
+                    <p class="text-xl text-gray-600 mb-8">Leveraging artificial intelligence and machine learning to create smarter, more efficient solutions that drive business growth and enhance user experiences.</p>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="text-center p-6 bg-primary/5 rounded-lg">
+                            <div class="text-3xl font-bold text-primary mb-2">85%</div>
+                            <div class="text-gray-700">Performance Improvement</div>
+                        </div>
+                        <div class="text-center p-6 bg-primary/5 rounded-lg">
+                            <div class="text-3xl font-bold text-primary mb-2">40+</div>
+                            <div class="text-gray-700">AI Projects Delivered</div>
+                        </div>
+                        <div class="text-center p-6 bg-primary/5 rounded-lg">
+                            <div class="text-3xl font-bold text-primary mb-2">60%</div>
+                            <div class="text-gray-700">Cost Reduction</div>
+                        </div>
+                        <div class="text-center p-6 bg-primary/5 rounded-lg">
+                            <div class="text-3xl font-bold text-primary mb-2">24/7</div>
+                            <div class="text-gray-700">Automated Operations</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="h-96 rounded-xl" style="background-image: url('https://readdy.ai/api/search-image?query=futuristic%20AI%20technology%20interface%20with%20neural%20networks%20machine%20learning%20algorithms%20and%20data%20visualization%20in%20modern%20blue%20and%20white%20professional%20design&width=600&height=400&seq=ai1&orientation=landscape'); background-size: cover; background-position: center;"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technologies & Platforms -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Technologies & Platforms</h2>
+                <p class="text-xl text-gray-600">Cutting-edge technology stack powering innovative solutions</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-8">
+                <div class="flex flex-col items-center p-4 bg-white rounded-lg hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 flex items-center justify-center mb-3">
+                        <i class="ri-reactjs-line ri-2x text-blue-500"></i>
+                    </div>
+                    <span class="text-sm font-medium text-gray-700">React</span>
+                </div>
+                <div class="flex flex-col items-center p-4 bg-white rounded-lg hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 flex items-center justify-center mb-3">
+                        <i class="ri-vuejs-line ri-2x text-green-500"></i>
+                    </div>
+                    <span class="text-sm font-medium text-gray-700">Vue.js</span>
+                </div>
+                <div class="flex flex-col items-center p-4 bg-white rounded-lg hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 flex items-center justify-center mb-3">
+                        <i class="ri-nodejs-line ri-2x text-green-600"></i>
+                    </div>
+                    <span class="text-sm font-medium text-gray-700">Node.js</span>
+                </div>
+                <div class="flex flex-col items-center p-4 bg-white rounded-lg hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 flex items-center justify-center mb-3">
+                        <i class="ri-database-2-line ri-2x text-orange-500"></i>
+                    </div>
+                    <span class="text-sm font-medium text-gray-700">MongoDB</span>
+                </div>
+                <div class="flex flex-col items-center p-4 bg-white rounded-lg hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 flex items-center justify-center mb-3">
+                        <i class="ri-amazon-line ri-2x text-orange-600"></i>
+                    </div>
+                    <span class="text-sm font-medium text-gray-700">AWS</span>
+                </div>
+                <div class="flex flex-col items-center p-4 bg-white rounded-lg hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 flex items-center justify-center mb-3">
+                        <i class="ri-docker-line ri-2x text-blue-600"></i>
+                    </div>
+                    <span class="text-sm font-medium text-gray-700">Docker</span>
+                </div>
+                <div class="flex flex-col items-center p-4 bg-white rounded-lg hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 flex items-center justify-center mb-3">
+                        <i class="ri-shopping-bag-line ri-2x text-purple-500"></i>
+                    </div>
+                    <span class="text-sm font-medium text-gray-700">Shopify</span>
+                </div>
+                <div class="flex flex-col items-center p-4 bg-white rounded-lg hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 flex items-center justify-center mb-3">
+                        <i class="ri-wordpress-line ri-2x text-blue-700"></i>
+                    </div>
+                    <span class="text-sm font-medium text-gray-700">WordPress</span>
+                </div>
+                <div class="flex flex-col items-center p-4 bg-white rounded-lg hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 flex items-center justify-center mb-3">
+                        <i class="ri-code-s-slash-line ri-2x text-red-500"></i>
+                    </div>
+                    <span class="text-sm font-medium text-gray-700">Magento</span>
+                </div>
+                <div class="flex flex-col items-center p-4 bg-white rounded-lg hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 flex items-center justify-center mb-3">
+                        <i class="ri-flutter-line ri-2x text-blue-400"></i>
+                    </div>
+                    <span class="text-sm font-medium text-gray-700">Flutter</span>
+                </div>
+                <div class="flex flex-col items-center p-4 bg-white rounded-lg hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 flex items-center justify-center mb-3">
+                        <i class="ri-android-line ri-2x text-green-500"></i>
+                    </div>
+                    <span class="text-sm font-medium text-gray-700">Android</span>
+                </div>
+                <div class="flex flex-col items-center p-4 bg-white rounded-lg hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 flex items-center justify-center mb-3">
+                        <i class="ri-apple-line ri-2x text-gray-700"></i>
+                    </div>
+                    <span class="text-sm font-medium text-gray-700">iOS</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies -->
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Success Stories</h2>
+                <p class="text-xl text-gray-600">Real results from our client partnerships and project deliveries</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl overflow-hidden border border-gray-100 hover:shadow-lg transition-shadow">
+                    <div class="h-48" style="background-image: url('https://readdy.ai/api/search-image?query=successful%20ecommerce%20platform%20dashboard%20showing%20growth%20metrics%20sales%20analytics%20and%20modern%20interface%20design%20in%20professional%20business%20environment&width=400&height=300&seq=case1&orientation=landscape'); background-size: cover; background-position: center;"></div>
+                    <div class="p-6">
+                        <div class="text-sm text-primary font-medium mb-2">TechCorp Solutions</div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">300% Revenue Growth</h3>
+                        <p class="text-gray-600 mb-4">Complete digital transformation resulting in tripled online revenue and enhanced customer experience</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500">eCommerce Platform</span>
+                            <button class="text-primary hover:text-blue-700 font-medium whitespace-nowrap">View Case Study →</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl overflow-hidden border border-gray-100 hover:shadow-lg transition-shadow">
+                    <div class="h-48" style="background-image: url('https://readdy.ai/api/search-image?query=mobile%20app%20interface%20showing%20user%20engagement%20metrics%20and%20modern%20mobile%20application%20design%20with%20clean%20user%20interface%20elements&width=400&height=300&seq=case2&orientation=landscape'); background-size: cover; background-position: center;"></div>
+                    <div class="p-6">
+                        <div class="text-sm text-primary font-medium mb-2">GlobalRetail Inc</div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">2M+ App Downloads</h3>
+                        <p class="text-gray-600 mb-4">Mobile-first strategy delivering exceptional user experience and driving massive user adoption</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500">Mobile App</span>
+                            <button class="text-primary hover:text-blue-700 font-medium whitespace-nowrap">View Case Study →</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl overflow-hidden border border-gray-100 hover:shadow-lg transition-shadow">
+                    <div class="h-48" style="background-image: url('https://readdy.ai/api/search-image?query=cloud%20infrastructure%20visualization%20showing%20server%20performance%20optimization%20and%20modern%20data%20center%20technology%20with%20monitoring%20dashboards&width=400&height=300&seq=case3&orientation=landscape'); background-size: cover; background-position: center;"></div>
+                    <div class="p-6">
+                        <div class="text-sm text-primary font-medium mb-2">Enterprise Systems</div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">50% Cost Reduction</h3>
+                        <p class="text-gray-600 mb-4">Cloud migration and optimization delivering significant cost savings and improved performance</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500">Cloud Solutions</span>
+                            <button class="text-primary hover:text-blue-700 font-medium whitespace-nowrap">View Case Study →</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-12">
+                <button class="border border-primary text-primary px-8 py-3 !rounded-button hover:bg-primary hover:text-white transition-colors whitespace-nowrap">
+                    View All Case Studies
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Testimonials -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">What Our Clients Say</h2>
+                <p class="text-xl text-gray-600">Trusted by businesses worldwide for exceptional results and service</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl border border-gray-100">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-yellow-400">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6">"nopAccelerate transformed our entire digital presence. Their expertise in eCommerce development helped us achieve 250% growth in online sales within the first year."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center mr-4">
+                            <i class="ri-user-line text-gray-500"></i>
+                        </div>
+                        <div>
+                            <div class="font-semibold text-gray-900">Sarah Johnson</div>
+                            <div class="text-sm text-gray-500">CEO, RetailMax</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-xl border border-gray-100">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-yellow-400">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6">"The team's technical expertise and project management skills are outstanding. They delivered our complex B2B platform on time and exceeded all expectations."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center mr-4">
+                            <i class="ri-user-line text-gray-500"></i>
+                        </div>
+                        <div>
+                            <div class="font-semibold text-gray-900">Michael Chen</div>
+                            <div class="text-sm text-gray-500">CTO, TechFlow</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-xl border border-gray-100">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-yellow-400">
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                            <i class="ri-star-fill"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6">"Their AI-powered solutions revolutionized our operations. The automation they implemented saved us 40% in operational costs while improving efficiency."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center mr-4">
+                            <i class="ri-user-line text-gray-500"></i>
+                        </div>
+                        <div>
+                            <div class="font-semibold text-gray-900">Emma Rodriguez</div>
+                            <div class="text-sm text-gray-500">Operations Director, LogiCorp</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industries We Serve -->
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Industries We Serve</h2>
+                <p class="text-xl text-gray-600">Specialized solutions across diverse industry verticals</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="text-center p-6 bg-white rounded-xl border border-gray-100 hover:shadow-lg transition-shadow">
+                    <div class="w-16 h-16 flex items-center justify-center bg-primary/10 rounded-full mx-auto mb-4">
+                        <i class="ri-shopping-bag-line ri-xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Retail & eCommerce</h3>
+                    <p class="text-gray-600">Advanced eCommerce platforms, inventory management, and customer experience solutions</p>
+                </div>
+                <div class="text-center p-6 bg-white rounded-xl border border-gray-100 hover:shadow-lg transition-shadow">
+                    <div class="w-16 h-16 flex items-center justify-center bg-primary/10 rounded-full mx-auto mb-4">
+                        <i class="ri-heart-pulse-line ri-xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Healthcare</h3>
+                    <p class="text-gray-600">HIPAA-compliant solutions, telemedicine platforms, and healthcare management systems</p>
+                </div>
+                <div class="text-center p-6 bg-white rounded-xl border border-gray-100 hover:shadow-lg transition-shadow">
+                    <div class="w-16 h-16 flex items-center justify-center bg-primary/10 rounded-full mx-auto mb-4">
+                        <i class="ri-bank-line ri-xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Finance & Banking</h3>
+                    <p class="text-gray-600">Secure fintech solutions, payment gateways, and financial management platforms</p>
+                </div>
+                <div class="text-center p-6 bg-white rounded-xl border border-gray-100 hover:shadow-lg transition-shadow">
+                    <div class="w-16 h-16 flex items-center justify-center bg-primary/10 rounded-full mx-auto mb-4">
+                        <i class="ri-factory-line ri-xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Manufacturing</h3>
+                    <p class="text-gray-600">Industrial IoT solutions, supply chain management, and production optimization systems</p>
+                </div>
+                <div class="text-center p-6 bg-white rounded-xl border border-gray-100 hover:shadow-lg transition-shadow">
+                    <div class="w-16 h-16 flex items-center justify-center bg-primary/10 rounded-full mx-auto mb-4">
+                        <i class="ri-graduation-cap-line ri-xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Education</h3>
+                    <p class="text-gray-600">E-learning platforms, student management systems, and educational technology solutions</p>
+                </div>
+                <div class="text-center p-6 bg-white rounded-xl border border-gray-100 hover:shadow-lg transition-shadow">
+                    <div class="w-16 h-16 flex items-center justify-center bg-primary/10 rounded-full mx-auto mb-4">
+                        <i class="ri-car-line ri-xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Automotive</h3>
+                    <p class="text-gray-600">Connected vehicle solutions, dealership management systems, and automotive marketplaces</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Primary CTA -->
+    <section class="py-20 bg-primary">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold text-white mb-6">Let's Build Something Amazing Together</h2>
+            <p class="text-xl text-blue-100 mb-8 max-w-3xl mx-auto">Ready to transform your business with cutting-edge technology? Our expert team is here to turn your vision into reality.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="bg-white text-primary px-8 py-4 !rounded-button hover:bg-gray-100 transition-colors text-lg font-semibold whitespace-nowrap">
+                    Get a Quote
+                </button>
+                <button class="border-2 border-white text-white px-8 py-4 !rounded-button hover:bg-white hover:text-primary transition-colors text-lg font-semibold whitespace-nowrap">
+                    Schedule Consultation
+                </button>
+                <button class="border-2 border-white text-white px-8 py-4 !rounded-button hover:bg-white hover:text-primary transition-colors text-lg font-semibold whitespace-nowrap">
+                    View Portfolio
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog & Articles -->
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Latest Insights</h2>
+                <p class="text-xl text-gray-600">Stay updated with the latest trends and insights in technology and digital transformation</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <article class="bg-white rounded-xl overflow-hidden border border-gray-100 hover:shadow-lg transition-shadow">
+                    <div class="h-48" style="background-image: url('https://readdy.ai/api/search-image?query=modern%20ecommerce%20trends%20and%20digital%20transformation%20concepts%20with%20futuristic%20technology%20elements%20and%20business%20growth%20visualization&width=400&height=300&seq=blog1&orientation=landscape'); background-size: cover; background-position: center;"></div>
+                    <div class="p-6">
+                        <div class="text-sm text-gray-500 mb-2">December 15, 2024</div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">The Future of eCommerce: AI-Driven Personalization</h3>
+                        <p class="text-gray-600 mb-4">Discover how artificial intelligence is revolutionizing online shopping experiences and driving unprecedented conversion rates...</p>
+                        <button class="text-primary hover:text-blue-700 font-medium whitespace-nowrap">Read More →</button>
+                    </div>
+                </article>
+                <article class="bg-white rounded-xl overflow-hidden border border-gray-100 hover:shadow-lg transition-shadow">
+                    <div class="h-48" style="background-image: url('https://readdy.ai/api/search-image?query=cloud%20migration%20strategy%20and%20enterprise%20technology%20transformation%20with%20modern%20data%20center%20and%20digital%20infrastructure%20elements&width=400&height=300&seq=blog2&orientation=landscape'); background-size: cover; background-position: center;"></div>
+                    <div class="p-6">
+                        <div class="text-sm text-gray-500 mb-2">December 12, 2024</div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">Cloud Migration Best Practices for Enterprise Success</h3>
+                        <p class="text-gray-600 mb-4">A comprehensive guide to successful cloud migration strategies that minimize risks and maximize business value...</p>
+                        <button class="text-primary hover:text-blue-700 font-medium whitespace-nowrap">Read More →</button>
+                    </div>
+                </article>
+                <article class="bg-white rounded-xl overflow-hidden border border-gray-100 hover:shadow-lg transition-shadow">
+                    <div class="h-48" style="background-image: url('https://readdy.ai/api/search-image?query=mobile%20app%20development%20trends%20and%20user%20experience%20design%20with%20modern%20smartphone%20interface%20and%20innovative%20technology%20concepts&width=400&height=300&seq=blog3&orientation=landscape'); background-size: cover; background-position: center;"></div>
+                    <div class="p-6">
+                        <div class="text-sm text-gray-500 mb-2">December 10, 2024</div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">Mobile-First Design: Creating Exceptional User Experiences</h3>
+                        <p class="text-gray-600 mb-4">Learn the essential principles of mobile-first design that drive user engagement and business growth...</p>
+                        <button class="text-primary hover:text-blue-700 font-medium whitespace-nowrap">Read More →</button>
+                    </div>
+                </article>
+            </div>
+            <div class="text-center mt-12">
+                <button class="border border-primary text-primary px-8 py-3 !rounded-button hover:bg-primary hover:text-white transition-colors whitespace-nowrap">
+                    View All Articles
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold text-gray-900 mb-6">Ready to Transform Your Business?</h2>
+            <p class="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">Join hundreds of successful companies who have accelerated their growth with our innovative technology solutions. Let's discuss your project today.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="bg-primary text-white px-8 py-4 !rounded-button hover:bg-blue-700 transition-colors text-lg font-semibold whitespace-nowrap">
+                    Start Your Project
+                </button>
+                <div class="flex items-center justify-center text-gray-600">
+                    <div class="w-4 h-4 flex items-center justify-center mr-2">
+                        <i class="ri-phone-line"></i>
+                    </div>
+                    <span>+1 (555) 123-4567</span>
+                </div>
+                <div class="flex items-center justify-center text-gray-600">
+                    <div class="w-4 h-4 flex items-center justify-center mr-2">
+                        <i class="ri-mail-line"></i>
+                    </div>
+                    <span>hello@nopaccelerate.com</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20">
+        <div class="max-w-4xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Frequently Asked Questions</h2>
+                <p class="text-xl text-gray-600">Get answers to common questions about our services and processes</p>
+            </div>
+            <div class="space-y-4">
+                <div class="bg-white border border-gray-200 rounded-lg">
+                    <button class="w-full px-6 py-4 text-left flex items-center justify-between faq-toggle" data-target="faq1">
+                        <span class="font-semibold text-gray-900">What types of eCommerce platforms do you specialize in?</span>
+                        <div class="w-5 h-5 flex items-center justify-center">
+                            <i class="ri-add-line text-gray-500 faq-icon"></i>
+                        </div>
+                    </button>
+                    <div id="faq1" class="faq-content hidden px-6 pb-4">
+                        <p class="text-gray-600">We specialize in all major eCommerce platforms including Shopify, Magento, WooCommerce, and custom-built solutions. Our team has extensive experience with B2B, B2C, and marketplace platforms.</p>
+                    </div>
+                </div>
+                <div class="bg-white border border-gray-200 rounded-lg">
+                    <button class="w-full px-6 py-4 text-left flex items-center justify-between faq-toggle" data-target="faq2">
+                        <span class="font-semibold text-gray-900">How long does a typical project take to complete?</span>
+                        <div class="w-5 h-5 flex items-center justify-center">
+                            <i class="ri-add-line text-gray-500 faq-icon"></i>
+                        </div>
+                    </button>
+                    <div id="faq2" class="faq-content hidden px-6 pb-4">
+                        <p class="text-gray-600">Project timelines vary based on complexity and scope. Simple websites typically take 4-8 weeks, while complex eCommerce platforms or enterprise solutions may take 3-6 months. We provide detailed timelines during the planning phase.</p>
+                    </div>
+                </div>
+                <div class="bg-white border border-gray-200 rounded-lg">
+                    <button class="w-full px-6 py-4 text-left flex items-center justify-between faq-toggle" data-target="faq3">
+                        <span class="font-semibold text-gray-900">Do you provide ongoing support and maintenance?</span>
+                        <div class="w-5 h-5 flex items-center justify-center">
+                            <i class="ri-add-line text-gray-500 faq-icon"></i>
+                        </div>
+                    </button>
+                    <div id="faq3" class="faq-content hidden px-6 pb-4">
+                        <p class="text-gray-600">Yes, we offer comprehensive support and maintenance packages including 24/7 monitoring, security updates, performance optimization, and technical support to ensure your platform runs smoothly.</p>
+                    </div>
+                </div>
+                <div class="bg-white border border-gray-200 rounded-lg">
+                    <button class="w-full px-6 py-4 text-left flex items-center justify-between faq-toggle" data-target="faq4">
+                        <span class="font-semibold text-gray-900">What is your approach to project management?</span>
+                        <div class="w-5 h-5 flex items-center justify-center">
+                            <i class="ri-add-line text-gray-500 faq-icon"></i>
+                        </div>
+                    </button>
+                    <div id="faq4" class="faq-content hidden px-6 pb-4">
+                        <p class="text-gray-600">We follow agile methodology with regular sprints, milestone reviews, and continuous client communication. You'll have access to project dashboards and regular updates throughout the development process.</p>
+                    </div>
+                </div>
+                <div class="bg-white border border-gray-200 rounded-lg">
+                    <button class="w-full px-6 py-4 text-left flex items-center justify-between faq-toggle" data-target="faq5">
+                        <span class="font-semibold text-gray-900">Can you help with digital marketing and SEO?</span>
+                        <div class="w-5 h-5 flex items-center justify-center">
+                            <i class="ri-add-line text-gray-500 faq-icon"></i>
+                        </div>
+                    </button>
+                    <div id="faq5" class="faq-content hidden px-6 pb-4">
+                        <p class="text-gray-600">Absolutely! We offer comprehensive digital marketing services including SEO optimization, PPC campaigns, social media marketing, and content strategy to help drive traffic and conversions to your platform.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Get In Touch</h2>
+                <p class="text-xl text-gray-600">Ready to start your project? Send us a message and we'll get back to you within 24 hours</p>
+            </div>
+            <div class="bg-white rounded-xl p-8 border border-gray-100">
+                <form class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Full Name</label>
+                        <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="John Smith">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Email Address</label>
+                        <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="john@company.com">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Company Name</label>
+                        <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="Your Company">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Project Type</label>
+                        <div class="relative">
+                            <button type="button" class="w-full px-4 py-3 border border-gray-300 rounded-lg text-left bg-white focus:ring-2 focus:ring-primary focus:border-transparent pr-8">
+                                Select Project Type
+                            </button>
+                            <div class="absolute right-3 top-1/2 transform -translate-y-1/2 w-4 h-4 flex items-center justify-center">
+                                <i class="ri-arrow-down-s-line text-gray-400"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="md:col-span-2">
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Project Details</label>
+                        <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="Tell us about your project requirements..."></textarea>
+                    </div>
+                    <div class="md:col-span-2">
+                        <button type="submit" class="w-full bg-primary text-white px-8 py-4 !rounded-button hover:bg-blue-700 transition-colors text-lg font-semibold whitespace-nowrap">
+                            Send Message
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <div><img style="width: 250px; height: 60px;" src="Screenshot_2025-11-20_002217-removebg-preview.png"></div>
+                    <p class="text-gray-300 mb-6">Accelerating digital transformation with innovative technology solutions and proven expertise.</p>
+                    <div class="flex space-x-4">
+                        <div class="w-8 h-8 flex items-center justify-center bg-gray-800 rounded-full hover:bg-primary transition-colors cursor-pointer">
+                            <i class="ri-linkedin-fill text-sm"></i>
+                        </div>
+                        <div class="w-8 h-8 flex items-center justify-center bg-gray-800 rounded-full hover:bg-primary transition-colors cursor-pointer">
+                            <i class="ri-twitter-fill text-sm"></i>
+                        </div>
+                        <div class="w-8 h-8 flex items-center justify-center bg-gray-800 rounded-full hover:bg-primary transition-colors cursor-pointer">
+                            <i class="ri-facebook-fill text-sm"></i>
+                        </div>
+                        <div class="w-8 h-8 flex items-center justify-center bg-gray-800 rounded-full hover:bg-primary transition-colors cursor-pointer">
+                            <i class="ri-instagram-fill text-sm"></i>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">eCommerce Development</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Mobile App Development</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Cloud Solutions</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Digital Transformation</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">UI/UX Design</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Case Studies</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Careers</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Blog</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contact Info</h4>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <div class="w-5 h-5 flex items-center justify-center mr-3">
+                                <i class="ri-phone-line text-primary"></i>
+                            </div>
+                            <span class="text-gray-300">+1 (555) 123-4567</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-5 h-5 flex items-center justify-center mr-3">
+                                <i class="ri-mail-line text-primary"></i>
+                            </div>
+                            <span class="text-gray-300">hello@nopaccelerate.com</span>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-5 h-5 flex items-center justify-center mr-3 mt-1">
+                                <i class="ri-map-pin-line text-primary"></i>
+                            </div>
+                            <span class="text-gray-300">123 Tech Street<br>San Francisco, CA 94105</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-gray-400 text-sm">© 2025 nopAccelerate. All rights reserved.</p>
+                    <div class="flex space-x-6 mt-4 md:mt-0">
+                        <a href="#" class="text-gray-400 hover:text-white text-sm transition-colors">Privacy Policy</a>
+                        <a href="#" class="text-gray-400 hover:text-white text-sm transition-colors">Terms of Service</a>
+                        <a href="#" class="text-gray-400 hover:text-white text-sm transition-colors">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script id="faq-functionality">
+        document.addEventListener('DOMContentLoaded', function() {
+            const faqToggles = document.querySelectorAll('.faq-toggle');
+            
+            faqToggles.forEach(toggle => {
+                toggle.addEventListener('click', function() {
+                    const targetId = this.getAttribute('data-target');
+                    const content = document.getElementById(targetId);
+                    const icon = this.querySelector('.faq-icon');
+                    
+                    if (content.classList.contains('hidden')) {
+                        content.classList.remove('hidden');
+                        icon.classList.remove('ri-add-line');
+                        icon.classList.add('ri-subtract-line');
+                    } else {
+                        content.classList.add('hidden');
+                        icon.classList.remove('ri-subtract-line');
+                        icon.classList.add('ri-add-line');
+                    }
+                });
+            });
+        });
+    </script>
+<script>
+    !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host.replace(".i.posthog.com", "-assets.i.posthog.com") + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], u.toString = function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e }, u.people.toString = function () { return u.toString(1) + ".people (stub)" }, o = "init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
+    posthog.init('phc_t9tkQZJiyi2ps9zUYm8TDsL6qXo4YmZx0Ot5rBlAlEd', {
+        api_host: 'https://us.i.posthog.com',
+        autocapture: false,
+        capture_pageview: false,
+        capture_pageleave: false,
+        capture_performance: {
+            web_vitals: false,
+        },
+        rageclick: false,
+    })
+    window.shareKey = 'N-Hn0F4eXxxDDAoG2sjnhA';
+    window.host = 'readdy.ai';
+</script>
+</body>
+</html>
